@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  background-color: black;
+  position: relative; /* <<< ต้องกำหนดให้ body เป็นจุดอ้างอิง */
+  height: 100vh; /* ใช้ vh เพื่อความแน่นอน */
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+}
+
+.card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  /* คุณสมบัติอื่นๆ เหมือนเดิม */
+  width: 350px;
+  height: 640px;
+  background-color: hsl(0, 0%, 12%);
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+.picture-profile {
+  border-radius: 50%;
+  width: 100px;
+}
+ul {
+  padding: 0;
+}
+
+li {
+  background-color: hsl(0, 0%, 20%);
+  width: 300px;
+  height: 50px;
+  color: white;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  margin-top: 15px;
+
+  font-weight: bold;
+}
+
+li:hover {
+  background-color: hsl(77, 94%, 57%);
+  color: hsl(0, 0%, 12%);
+}
+
+img {
+  margin-top: 40px;
+}
+
+p,
+h1 {
+  color: white;
+}
+
+.location {
+  color: hsl(75, 94%, 57%);
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.bio {
+  margin-top: 30px;
+  font-weight: 400;
+}
+
+.name {
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+@media (max-width: 376px) {
+  .card {
+    width: 335px;
+  }
+}
